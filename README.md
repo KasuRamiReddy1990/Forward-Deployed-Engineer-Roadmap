@@ -25,10 +25,6 @@
   
 ---
 
-> **Note: We will keep updating this roadmap with new topics and blogs.**
-
----
-
 ### Who is a Forward Deployed Engineer?
 
 A Forward Deployed Engineer (FDE) is a software engineer who works directly with the customer to take an AI product from a demo to a working system in production, inside the customer's real systems, data, and workflows.
