@@ -26,26 +26,7 @@
 - [Step 12: AI System Design and Infrastructure](#step-12-ai-system-design-and-infrastructure)
 - [Step 13: Customer Use Case: Real-Time Voice AI Agent](#step-13-customer-use-case-real-time-voice-ai-agent)
 - [Step 14: Prepare for Forward Deployed Engineer Interviews](#step-14-prepare-for-forward-deployed-engineer-interviews)
-
-### Prepared and maintained by the **Founder** of [Outcome School](https://outcomeschool.com): Amit Shekhar
-
-### Follow Amit Shekhar
-
-- [X/Twitter](https://twitter.com/amitiitbhu)
-- [LinkedIn](https://www.linkedin.com/in/amit-shekhar-iitbhu)
-- [GitHub](https://github.com/amitshekhariitbhu)
-
-### Follow Outcome School
-
-- [YouTube](https://youtube.com/@OutcomeSchool)
-- [X/Twitter](https://x.com/outcome_school)
-- [LinkedIn](https://www.linkedin.com/company/outcomeschool)
-- [GitHub](https://github.com/OutcomeSchool)
-
-## I teach at Outcome School
-
-- [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
-
+  
 ---
 
 > **Note: We will keep updating this roadmap with new topics and blogs.**
@@ -413,23 +394,5 @@ FDE interviews usually test three things:
 - **Coding with AI Agents:** practical, real-world development using AI coding agents to build, debug, and ship a feature end to end.
 - **AI system design:** designing a RAG system, an agent, or a voice agent for a given customer problem, with trade-offs on quality, latency, cost, and security. Steps 5 to 13 and the [AI System Design](https://github.com/amitshekhariitbhu/ai-system-design) guide prepare us for this.
 - **Customer scenarios:** a vague business problem is given, and we must ask the right questions, define success, pick an approach, and explain it simply. Step 0 and Step 8 prepare us for this.
-
-Join the [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) program at Outcome School to learn all of these.
-
-### License
-
-```
-   Copyright (C) 2026 Outcome School
-
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
    limitations under the License.
 ```
