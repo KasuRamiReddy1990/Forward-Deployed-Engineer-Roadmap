@@ -1,7 +1,3 @@
-<p align="center">
-    <img alt="Forward Deployed Engineer Roadmap">
-</p>
-
 # Forward Deployed Engineer Roadmap
 
 > Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic
